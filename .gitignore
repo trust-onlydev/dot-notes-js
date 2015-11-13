@@ -1,14 +1,12 @@
-# os x stuff
-.DS_Store
+# Coverage directory used by tools like istanbul
+coverage
 
-# idea products
-.idea
-
-# node stuff
+# Dependency directory
+# https://www.npmjs.org/doc/misc/npm-faq.html#should-i-check-my-node_modules-folder-into-git
 node_modules
 
-# npm stuff
-npm-debug.log
+# tmp
+.tmp
 
-# coverage
-coverage.html
+# idea
+.idea
